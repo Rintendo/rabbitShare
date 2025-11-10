@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="/styles/main.css">
+    <script defer src="/js/helpers.js"></script>
+    <title>RabbitShare</title>
+</head>
+<!-- https://www.figma.com/design/Rm7OREzZPIVFNCgETcDdbO/Rabbit-Share?node-id=3-2929&t=JdmqrZ9SDLfZ2qCD-0 -->
+<body>
+<header>
+    <nav>
+        <p class="logo">RabbitShare</p>
+        <p class="login">Login</p>
+    </nav>
+</header>
+<section class="first">
+    <div class="chatbox">
+
+<div class="chatboxWrap">
+    <!-- <div class="message"> sampleMessage </div>
+        <div class="message"> sampleMessage2 </div> -->
+
+</div>
+
+    <form class="chatBar" action="/send" method="post" enctype="multipart/form-data">
+ 
+    <div class="chatWrap">
+                <label class="upload chatButton">
+                    <input name="imgUp" id="imgUp" type="file">
+                </label>                
+                <label for="chat" id="chatLabel">
+                    <input name="chat" id="chat" type="text">
+                </label>
+            <button class="send chatButton" type="button"></button>
+    </div>
+<!-- <input type="submit"> -->
+
+    </form>
+</div>
+</section>
+</body>
+</html>
